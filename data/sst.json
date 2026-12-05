@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-04T19:46:02Z",
+  "updated": "2026-12-05T19:20:46Z",
   "note": "Satellite estimates near L Street Beach and nearby; 1-2 days old, less reliable right at the shore.",
   "sources": [
     {
       "key": "blended",
       "name": "NOAA blended SST (~5 km)",
-      "time": "2026-12-02T12:00:00Z",
+      "time": "2026-12-03T12:00:00Z",
       "lat": 42.325,
       "lon": -71.025,
-      "tempC": 9.61
+      "tempC": 9.48
     }
   ],
   "sites": [
@@ -16,10 +16,10 @@
       "key": "lst",
       "name": "L Street / Pleasure Bay",
       "blended": {
-        "time": "2026-12-02T12:00:00Z",
+        "time": "2026-12-03T12:00:00Z",
         "lat": 42.325,
         "lon": -71.025,
-        "tempC": 9.61
+        "tempC": 9.48
       },
       "mur": null
     },
@@ -27,10 +27,10 @@
       "key": "dorchester",
       "name": "Dorchester Bay (Tenean / Malibu)",
       "blended": {
-        "time": "2026-12-02T12:00:00Z",
+        "time": "2026-12-03T12:00:00Z",
         "lat": 42.325,
         "lon": -71.025,
-        "tempC": 9.61
+        "tempC": 9.48
       },
       "mur": null
     },
@@ -38,26 +38,39 @@
       "key": "quincy",
       "name": "Quincy Bay (Wollaston)",
       "blended": {
-        "time": "2026-12-02T12:00:00Z",
+        "time": "2026-12-03T12:00:00Z",
         "lat": 42.275,
         "lon": -70.975,
-        "tempC": 9.66
+        "tempC": 9.51
       },
-      "mur": null
+      "mur": {
+        "time": "2026-12-04T09:00:00Z",
+        "lat": 42.29,
+        "lon": -70.99,
+        "tempC": 10.15
+      }
     },
     {
       "key": "buoy44013",
       "name": "At buoy 44013 (offshore)",
       "blended": {
-        "time": "2026-12-02T12:00:00Z",
+        "time": "2026-12-03T12:00:00Z",
         "lat": 42.325,
         "lon": -70.675,
-        "tempC": 10.36
+        "tempC": 10.17
       },
       "mur": null
     }
   ],
   "history": [
+    {
+      "date": "2026-12-03",
+      "blended": 9.48,
+      "blended_dorchester": 9.48,
+      "blended_quincy": 9.51,
+      "blended_buoy44013": 10.17,
+      "buoy": 10.36
+    },
     {
       "date": "2026-12-02",
       "blended": 9.61,
@@ -160,15 +173,7 @@
       "blended_dorchester": 10.26,
       "blended_quincy": 10.34,
       "blended_buoy44013": 11.37,
-      "buoy": 11.69
-    },
-    {
-      "date": "2026-11-19",
-      "blended": 10.41,
-      "blended_dorchester": 10.41,
-      "blended_quincy": 10.52,
-      "blended_buoy44013": 11.53,
-      "buoy": 11.92
+      "buoy": 11.72
     }
   ]
 }
