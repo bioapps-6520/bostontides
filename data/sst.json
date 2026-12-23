@@ -1,39 +1,26 @@
 {
-  "updated": "2026-12-22T17:59:37Z",
+  "updated": "2026-12-23T17:56:13Z",
   "note": "Satellite estimates near L Street Beach and nearby; 1-2 days old, less reliable right at the shore.",
   "sources": [
-    {
-      "key": "blended",
-      "name": "NOAA blended SST (~5 km)",
-      "time": "2026-12-19T12:00:00Z",
-      "lat": 42.325,
-      "lon": -71.025,
-      "tempC": 8.34
-    },
     {
       "key": "mur",
       "name": "NASA MUR SST (~1 km)",
       "time": "2026-12-21T09:00:00Z",
       "lat": 42.33,
       "lon": -71.02,
-      "tempC": 8.63
+      "tempC": 8.45
     }
   ],
   "sites": [
     {
       "key": "lst",
       "name": "L Street / Pleasure Bay",
-      "blended": {
-        "time": "2026-12-19T12:00:00Z",
-        "lat": 42.325,
-        "lon": -71.025,
-        "tempC": 8.34
-      },
+      "blended": null,
       "mur": {
         "time": "2026-12-21T09:00:00Z",
         "lat": 42.33,
         "lon": -71.02,
-        "tempC": 8.63
+        "tempC": 8.45
       }
     },
     {
@@ -44,7 +31,7 @@
         "time": "2026-12-21T09:00:00Z",
         "lat": 42.31,
         "lon": -71.03,
-        "tempC": 8.65
+        "tempC": 8.46
       }
     },
     {
@@ -55,7 +42,7 @@
         "time": "2026-12-21T09:00:00Z",
         "lat": 42.28,
         "lon": -71,
-        "tempC": 8.69
+        "tempC": 8.49
       }
     },
     {
@@ -66,33 +53,33 @@
         "time": "2026-12-21T09:00:00Z",
         "lat": 42.35,
         "lon": -70.65,
-        "tempC": 9.09
+        "tempC": 8.97
       }
     }
   ],
   "history": [
     {
       "date": "2026-12-21",
-      "mur": 8.63,
-      "mur_dorchester": 8.65,
-      "mur_quincy": 8.69,
-      "mur_buoy44013": 9.09,
+      "mur": 8.45,
+      "mur_dorchester": 8.46,
+      "mur_quincy": 8.49,
+      "mur_buoy44013": 8.97,
       "buoy": 9.61
     },
     {
       "date": "2026-12-20",
-      "mur": 8.34,
-      "mur_dorchester": 8.37,
-      "mur_quincy": 8.4,
-      "mur_buoy44013": 9.24,
+      "mur": 8.26,
+      "mur_dorchester": 8.27,
+      "mur_quincy": 8.31,
+      "mur_buoy44013": 9.29,
       "buoy": 9.71
     },
     {
       "date": "2026-12-19",
-      "mur": 8.23,
-      "mur_dorchester": 8.25,
-      "mur_quincy": 8.28,
-      "mur_buoy44013": 9.23,
+      "mur": 8.25,
+      "mur_dorchester": 8.27,
+      "mur_quincy": 8.31,
+      "mur_buoy44013": 9.25,
       "buoy": 9.66
     },
     {
@@ -181,7 +168,7 @@
       "mur_dorchester": 9.72,
       "mur_quincy": 9.76,
       "mur_buoy44013": 9.84,
-      "buoy": 10.23
+      "buoy": 10.2
     }
   ]
 }
