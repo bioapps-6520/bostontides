@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-31T18:51:31Z",
+  "updated": "2027-01-01T18:53:36Z",
   "note": "Satellite estimates near L Street Beach and nearby; 1-2 days old, less reliable right at the shore.",
   "sources": [
     {
       "key": "blended",
       "name": "NOAA blended SST (~5 km)",
-      "time": "2026-12-30T12:00:00Z",
+      "time": "2026-12-31T12:00:00Z",
       "lat": 42.325,
       "lon": -71.025,
-      "tempC": 7.59
+      "tempC": 7.49
     },
     {
       "key": "mur",
       "name": "NASA MUR SST (~1 km)",
-      "time": "2026-12-30T09:00:00Z",
+      "time": "2026-12-31T09:00:00Z",
       "lat": 42.33,
       "lon": -71.02,
-      "tempC": 8.29
+      "tempC": 8.2
     }
   ],
   "sites": [
@@ -24,68 +24,80 @@
       "key": "lst",
       "name": "L Street / Pleasure Bay",
       "blended": {
-        "time": "2026-12-30T12:00:00Z",
+        "time": "2026-12-31T12:00:00Z",
         "lat": 42.325,
         "lon": -71.025,
-        "tempC": 7.59
+        "tempC": 7.49
       },
       "mur": {
-        "time": "2026-12-30T09:00:00Z",
+        "time": "2026-12-31T09:00:00Z",
         "lat": 42.33,
         "lon": -71.02,
-        "tempC": 8.29
+        "tempC": 8.2
       }
     },
     {
       "key": "dorchester",
       "name": "Dorchester Bay (Tenean / Malibu)",
       "blended": {
-        "time": "2026-12-30T12:00:00Z",
+        "time": "2026-12-31T12:00:00Z",
         "lat": 42.325,
         "lon": -71.025,
-        "tempC": 7.59
+        "tempC": 7.49
       },
       "mur": {
-        "time": "2026-12-30T09:00:00Z",
+        "time": "2026-12-31T09:00:00Z",
         "lat": 42.31,
         "lon": -71.03,
-        "tempC": 8.31
+        "tempC": 8.21
       }
     },
     {
       "key": "quincy",
       "name": "Quincy Bay (Wollaston)",
       "blended": {
-        "time": "2026-12-30T12:00:00Z",
+        "time": "2026-12-31T12:00:00Z",
         "lat": 42.275,
         "lon": -70.975,
-        "tempC": 7.63
+        "tempC": 7.53
       },
       "mur": {
-        "time": "2026-12-30T09:00:00Z",
+        "time": "2026-12-31T09:00:00Z",
         "lat": 42.28,
         "lon": -71,
-        "tempC": 8.36
+        "tempC": 8.25
       }
     },
     {
       "key": "buoy44013",
       "name": "At buoy 44013 (offshore)",
       "blended": {
-        "time": "2026-12-30T12:00:00Z",
+        "time": "2026-12-31T12:00:00Z",
         "lat": 42.325,
         "lon": -70.675,
-        "tempC": 8.46
+        "tempC": 8.48
       },
       "mur": {
-        "time": "2026-12-30T09:00:00Z",
+        "time": "2026-12-31T09:00:00Z",
         "lat": 42.35,
         "lon": -70.65,
-        "tempC": 8.51
+        "tempC": 8.4
       }
     }
   ],
   "history": [
+    {
+      "date": "2026-12-31",
+      "blended": 7.49,
+      "mur": 8.2,
+      "blended_dorchester": 7.49,
+      "mur_dorchester": 8.21,
+      "blended_quincy": 7.53,
+      "mur_quincy": 8.25,
+      "blended_buoy44013": 8.48,
+      "mur_buoy44013": 8.4,
+      "buoy": 8.35
+    },
     {
       "date": "2026-12-30",
       "blended": 7.59,
@@ -93,33 +105,33 @@
       "blended_dorchester": 7.59,
       "mur_dorchester": 8.31,
       "blended_quincy": 7.63,
-      "mur_quincy": 8.36,
+      "mur_quincy": 8.34,
       "blended_buoy44013": 8.46,
-      "mur_buoy44013": 8.51,
+      "mur_buoy44013": 8.45,
       "buoy": 8.53
     },
     {
       "date": "2026-12-29",
       "blended": 7.91,
-      "mur": 8.41,
+      "mur": 8.14,
       "blended_dorchester": 7.91,
-      "mur_dorchester": 8.43,
+      "mur_dorchester": 8.16,
       "blended_quincy": 7.96,
-      "mur_quincy": 8.47,
+      "mur_quincy": 8.22,
       "blended_buoy44013": 8.72,
-      "mur_buoy44013": 8.6,
+      "mur_buoy44013": 8.5,
       "buoy": 9.11
     },
     {
       "date": "2026-12-28",
       "blended": 7.76,
-      "mur": 8.8,
+      "mur": 8.72,
       "blended_dorchester": 7.76,
-      "mur_dorchester": 8.81,
+      "mur_dorchester": 8.73,
       "blended_quincy": 7.79,
-      "mur_quincy": 8.85,
+      "mur_quincy": 8.78,
       "blended_buoy44013": 8.56,
-      "mur_buoy44013": 9.2,
+      "mur_buoy44013": 9.12,
       "buoy": 9.25
     },
     {
@@ -127,9 +139,9 @@
       "blended": 7.82,
       "mur": 8.76,
       "blended_dorchester": 7.82,
-      "mur_dorchester": 8.78,
+      "mur_dorchester": 8.79,
       "blended_quincy": 7.87,
-      "mur_quincy": 8.83,
+      "mur_quincy": 8.84,
       "blended_buoy44013": 8.8,
       "mur_buoy44013": 9.22,
       "buoy": 9.19
@@ -241,18 +253,6 @@
       "blended_buoy44013": 9.39,
       "mur_buoy44013": 9.47,
       "buoy": 9.7
-    },
-    {
-      "date": "2026-12-17",
-      "blended": 8.75,
-      "mur": 8.99,
-      "blended_dorchester": 8.75,
-      "mur_dorchester": 8.98,
-      "blended_quincy": 8.83,
-      "mur_quincy": 9.01,
-      "blended_buoy44013": 9.75,
-      "mur_buoy44013": 9.68,
-      "buoy": 9.83
     }
   ]
 }
